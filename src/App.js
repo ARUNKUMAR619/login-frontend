@@ -2,7 +2,7 @@ import { useState } from "react"
 import axios from "axios"
 import { useNavigate } from "react-router-dom"
 
-const API_URL = process.env.REACT_APP_API_URL || "https://login-backend-production-cb13.up.railway.app"
+const API_URL = process.env.REACT_APP_API_URL || "https://login-backend-fva3.onrender.com"
 
 function App() {
   const navigate = useNavigate()
