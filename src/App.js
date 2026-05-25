@@ -37,7 +37,9 @@ function App() {
         if (data.data) {
           navigate("/success")
         } else {
-          setError("Invalid username or password.")
+          setError("Invalid username or password." )
+          navigate("/fail")
+
         }
       })
       .catch(function () {
